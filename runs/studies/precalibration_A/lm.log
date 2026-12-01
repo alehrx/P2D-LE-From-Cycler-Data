@@ -1,0 +1,26 @@
+fit_lm precalibration_A: 3 tests ['C07 VAL', 'C07 HPPC', 'C07 C20'] | 14 parameters | 16 starts, 25 iterations, h 0.001 | knee-weighted samples 373
+lm iteration 1: 16 active, best sum r^2 756.8 (start 7), median of the active 2.915e+05, 304 evaluations, 80 s
+lm iteration 2: 16 active, best sum r^2 756.8 (start 7), median of the active 2.493e+05, 592 evaluations, 131 s
+lm iteration 3: 16 active, best sum r^2 202.1 (start 7), median of the active 2.228e+05, 880 evaluations, 183 s
+lm iteration 4: 8 active, best sum r^2 197.4 (start 7), median of the active 9.16e+04, 1024 evaluations, 234 s
+lm iteration 5: 8 active, best sum r^2 192.7 (start 7), median of the active 8.841e+04, 1168 evaluations, 282 s
+lm iteration 6: 7 active, best sum r^2 192.7 (start 7), median of the active 8.841e+04, 1312 evaluations, 330 s
+lm iteration 7: 6 active, best sum r^2 192.7 (start 7), median of the active 7.302e+04, 1438 evaluations, 381 s
+lm iteration 8: 4 active, best sum r^2 192.7 (start 7), median of the active 1.932e+04, 1510 evaluations, 429 s
+lm iteration 9: 2 active, best sum r^2 192.7 (start 7), median of the active 1.824e+04, 1582 evaluations, 475 s
+lm iteration 10: 2 active, best sum r^2 192.7 (start 7), median of the active 1.73e+04, 1618 evaluations, 521 s
+lm iteration 11: 2 active, best sum r^2 192.7 (start 7), median of the active 1.618e+04, 1654 evaluations, 565 s
+lm iteration 12: 2 active, best sum r^2 192.7 (start 7), median of the active 1.586e+04, 1690 evaluations, 608 s
+lm iteration 13: 2 active, best sum r^2 181.4 (start 11), median of the active 1.572e+04, 1726 evaluations, 652 s
+lm iteration 14: 2 active, best sum r^2 129.9 (start 11), median of the active 1.477e+04, 1762 evaluations, 696 s
+lm iteration 15: 2 active, best sum r^2 104.7 (start 11), median of the active 1.384e+04, 1798 evaluations, 740 s
+lm iteration 16: 2 active, best sum r^2 99.09 (start 11), median of the active 1.332e+04, 1834 evaluations, 784 s
+lm iteration 17: 2 active, best sum r^2 91.93 (start 11), median of the active 1.315e+04, 1870 evaluations, 828 s
+lm iteration 18: 2 active, best sum r^2 90.47 (start 11), median of the active 1.305e+04, 1906 evaluations, 871 s
+lm iteration 19: 2 active, best sum r^2 90.19 (start 11), median of the active 1.288e+04, 1942 evaluations, 915 s
+lm iteration 20: 2 active, best sum r^2 88.86 (start 11), median of the active 1.279e+04, 1978 evaluations, 958 s
+lm iteration 21: 2 active, best sum r^2 88.7 (start 11), median of the active 1.269e+04, 2014 evaluations, 1002 s
+lm iteration 22: 2 active, best sum r^2 88.49 (start 11), median of the active 1.248e+04, 2050 evaluations, 1046 s
+lm iteration 23: 2 active, best sum r^2 87.46 (start 11), median of the active 1.17e+04, 2086 evaluations, 1089 s
+lm iteration 24: 2 active, best sum r^2 87.46 (start 11), median of the active 1.103e+04, 2122 evaluations, 1134 s
+lm iteration 25: 2 active, best sum r^2 87.36 (start 11), median of the active 1.062e+04, 2158 evaluations, 1178 s

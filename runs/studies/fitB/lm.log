@@ -1,0 +1,30 @@
+fit_lm fitB: 5 tests ['C07 VAL', 'C08 VAL', 'C09 VAL', 'C07 HPPC', 'C07 C20'] | 13 parameters | 32 starts, 40 iterations, h 0.001 | knee-weighted samples 558
+starts: 32 Sobol in a box of width 0.40 (unit cube) around precalibration for ['theta_n', 'theta_p', 'I0_p', 'R_e', 'eps_p', 'r_np', 'De_f', 'L_e']; full range for ['Ea_Dn', 'Ea_Dp', 'Ea_r', 'dUdT0', 'dEa_De']
+fit_lm fitB: 5 tests ['C07 VAL', 'C08 VAL', 'C09 VAL', 'C07 HPPC', 'C07 C20'] | 13 parameters | 32 starts, 40 iterations, h 0.001 | knee-weighted samples 558
+starts: 32 Sobol in a box of width 0.40 (unit cube) around precalibration for ['theta_n', 'theta_p', 'I0_p', 'R_e', 'eps_p', 'r_np', 'De_f', 'L_e']; full range for ['Ea_Dn', 'Ea_Dp', 'Ea_r', 'dUdT0', 'dEa_De']
+lm iteration 1: 32 active, best sum r^2 961.3 (start 3), median of the active 5.619e+04, 576 evaluations, 114 s
+lm iteration 2: 32 active, best sum r^2 754.8 (start 19), median of the active 3.957e+04, 1120 evaluations, 191 s
+lm iteration 3: 32 active, best sum r^2 558.9 (start 19), median of the active 2.893e+04, 1664 evaluations, 268 s
+lm iteration 4: 32 active, best sum r^2 383.7 (start 19), median of the active 2.024e+04, 2208 evaluations, 346 s
+lm iteration 5: 32 active, best sum r^2 332.4 (start 19), median of the active 1.57e+04, 2752 evaluations, 423 s
+lm respawn at iteration 6: 16 of the 16 pruned starts restarted around start 19 (sum r^2 332.4; their best 330), unit-cube sd 0.003..0.0374
+lm iteration 6: 32 active, best sum r^2 311.5 (start 28), median of the active 327.4, 3312 evaluations, 532 s
+lm iteration 7: 32 active, best sum r^2 308.8 (start 28), median of the active 320.4, 3856 evaluations, 609 s
+lm iteration 8: 31 active, best sum r^2 308.1 (start 6), median of the active 316.1, 4400 evaluations, 686 s
+lm iteration 9: 31 active, best sum r^2 308.1 (start 6), median of the active 314.2, 4927 evaluations, 770 s
+lm iteration 10: 31 active, best sum r^2 308.1 (start 6), median of the active 313.8, 5454 evaluations, 849 s
+lm iteration 11: 31 active, best sum r^2 308.1 (start 13), median of the active 313.8, 5981 evaluations, 927 s
+lm respawn at iteration 12: 23 of the 23 pruned starts restarted around start 13 (sum r^2 308.1; their best 308.7), unit-cube sd 0.003..0.0334
+lm iteration 12: 30 active, best sum r^2 307.5 (start 24), median of the active 308.8, 6531 evaluations, 1038 s
+lm iteration 13: 28 active, best sum r^2 307.4 (start 30), median of the active 308.1, 7041 evaluations, 1120 s
+lm iteration 14: 27 active, best sum r^2 307.2 (start 22), median of the active 307.9, 7517 evaluations, 1199 s
+lm iteration 15: 25 active, best sum r^2 307.2 (start 22), median of the active 307.7, 7976 evaluations, 1279 s
+lm iteration 16: 24 active, best sum r^2 307 (start 7), median of the active 307.6, 8401 evaluations, 1358 s
+lm iteration 17: 21 active, best sum r^2 307 (start 7), median of the active 307.6, 8809 evaluations, 1436 s
+lm iteration 18: 21 active, best sum r^2 307 (start 7), median of the active 307.6, 9166 evaluations, 1512 s
+lm iteration 19: 14 active, best sum r^2 307 (start 7), median of the active 307.6, 9523 evaluations, 1583 s
+lm iteration 20: 10 active, best sum r^2 307 (start 7), median of the active 307.6, 9761 evaluations, 1654 s
+lm iteration 21: 3 active, best sum r^2 307 (start 7), median of the active 307.5, 9931 evaluations, 1724 s
+lm iteration 22: 1 active, best sum r^2 307 (start 7), median of the active 307.3, 9982 evaluations, 1788 s
+lm iteration 23: 1 active, best sum r^2 307 (start 7), median of the active 307.1, 9999 evaluations, 1849 s
+lm iteration 24: 0 active, best sum r^2 307 (start 7), median of the active 307.1, 10016 evaluations, 1906 s

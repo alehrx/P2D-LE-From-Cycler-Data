@@ -1,0 +1,8 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pkl
+*.npz
+lm_state*.npz
+runs/studies/*/figures/
+runs/fig_*
+!runs/studies/fitB_trace/lm_state_*.npz
